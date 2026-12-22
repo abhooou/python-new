@@ -59,6 +59,8 @@
 #         else:
 #              print("###-----INVALID OPTION-----###")
 
+#---------ELECTRICITY BILL--------------
+
 units = int(input("ENTER YOUR ELECTRICITY UNITS:"))
 if(units<=100):
     bill=units * 1.5
