@@ -1,4 +1,4 @@
-# name = "abhoooooou"
+# name = "Aboobacker"
 # age = 24
 # course_name = "python"
 
@@ -304,12 +304,12 @@
 # else:
 #     print("Not a palindrome")
 
-#------------Palindrome using numbers-------------
-a = int(input("Enter a number :"))
-for i in range(1,11):
-    answer = int(input(f"{a} x{i} ="))
-    if answer == a*i:
-        print("correct answer")
-    else:
-        print("Wrong answer")
-        print("Correct answer is :",a*i)
+# ------------MULTIPLICATION TABLE-------------
+# a = int(input("Enter a number :"))
+# for i in range(1,11):
+#     answer = int(input(f"{a} x{i} ="))
+#     if answer == a*i:
+#         print("correct answer")
+#     else:
+#         print("Wrong answer")
+#         print("Correct answer is :",a*i)
